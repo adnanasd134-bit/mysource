@@ -9,7 +9,7 @@ from telethon.tl.functions.account import UpdateProfileRequest
 
 API_ID = 34821159
 API_HASH = "342f79e7aa1d0e69af7818c58fad0efd"
-GOOGLE_API_KEY = "AQ.AQ.Ab8RN6LM-_xcXZrV_1K4s-uWUkEyZc4b75TdieK_ErSkgEONHQ
+GOOGLE_API_KEY = "AQ.Ab8RN6LM-_xcXZrV_1K4s-uWUkEyZc4b75TdieK_ErSkgEONHQ
 "
 API_URL = "https://generativelanguage.googleapis." + "com/v1beta/interactions"
 
