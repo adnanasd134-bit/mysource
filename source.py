@@ -12,7 +12,7 @@ API_HASH = "342f79e7aa1d0e69af7818c58fad0efd"
 GOOGLE_API_KEY = "AQ.Ab8RN6LD9IDCJ1jD7O5hY7aFTFupg0n2-WX8gUUcSMZzndGufw"
 API_URL = "https://generativelanguage.googleapis." + "com/v1beta/interactions"
 
-client = TelegramClient('/data/data/com.termux/files/home/mysource/my_session', API_ID, API_HASH)
+client = TelegramClient('my_session', API_ID, API_HASH)
 START_TIME = time.time()
 AUTO_REPLY, AUTO_SAVE, WELCOME, AFK = False, True, True, False
 AR_MSG = "أهلاً بك، أنا مشغول حالياً وسأرد عليك لاحقاً."
