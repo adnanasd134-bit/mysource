@@ -1,4 +1,4 @@
-import web_keepalive
+
 import os, time, random, asyncio, requests
 from datetime import datetime
 from gtts import gTTS
@@ -261,6 +261,7 @@ async def tag_all(e):
     for i in range(0, len(mentions), 5):
         await client.send_message(e.chat_id, f"📢 **{msg}**\n" + " | ".join(mentions[i:i+5]))
         await asyncio.sleep(1)
+import web_keepalive
 
 print("🚀 جاري التشغيل...")
 client.start()
