@@ -1,3 +1,4 @@
+import web_keepalive
 import os, time, random, asyncio, requests
 from datetime import datetime
 from gtts import gTTS
