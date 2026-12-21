@@ -1,0 +1,5 @@
+telethon
+requests
+gTTS
+Pillow
+yt-dlp
