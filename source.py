@@ -5,16 +5,20 @@ from gtts import gTTS
 from PIL import Image
 import yt_dlp
 from telethon import TelegramClient, events
+from telethon.sessions import StringSession
 from telethon.tl.functions.account import UpdateProfileRequest
 
-API_ID = 34821159
-API_HASH = "342f79e7aa1d0e69af7818c58fad0efd"
-GOOGLE_API_KEY = "AQ.Ab8RN6LM-_xcXZrV_1K4s-uWUkEyZc4b75TdieK_ErSkgEONHQ
-"
-API_URL = "https://generativelanguage.googleapis." + "com/v1beta/interactions"
+API_ID = int(os.environ.get("APP_ID") or os.environ.get("API_ID", 0))
+API_HASH = os.environ.get("API_HASH", "")
+STRING_SESSION = os.environ.get("STRING_SESSION", "")
+GOOGLE_API_KEY = os.environ.get("GOOGLE_API_KEY", "")
 
-client = TelegramClient('my_session', API_ID, API_HASH)
-START_TIME = time.time()
+API_URL = "https://generativelanguage." + "googleapis." + "com/v1beta/interactions"
+
+
+
+client = TelegramClient(StringSession(STRING_SESSION), API_ID, API_HASH)
+
 AUTO_REPLY, AUTO_SAVE, WELCOME, AFK = False, True, True, False
 AR_MSG = "أهلاً بك، أنا مشغول حالياً وسأرد عليك لاحقاً."
 WEL_MSG = "أهلاً بك يا {name} في مجموعتنا، نورت المكان!"
